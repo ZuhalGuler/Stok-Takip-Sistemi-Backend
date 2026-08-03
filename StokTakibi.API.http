@@ -1,0 +1,6 @@
+@StokTakibi.API_HostAddress = http://localhost:5043
+
+GET {{StokTakibi.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
